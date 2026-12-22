@@ -102,6 +102,66 @@
     .fast { color: var(--fast); background: var(--fast-bg); }
     .count { font-size: 0.82rem; color: var(--muted); }
     .note { color: var(--muted); font-size: 0.8rem; }
+
+    /* Mobil nézet: kártyás elrendezés, hogy minden szolgáltató egyszerre látszódjon */
+    @media (max-width: 680px) {
+      body { padding: 14px 10px 36px; }
+      h1 { font-size: 1.25rem; }
+      .sub { font-size: 0.82rem; }
+      .cards { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .card { padding: 10px 11px; }
+      .card .val { font-size: 1.2rem; }
+      .table-wrap { background: transparent; border: none; overflow-x: visible; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      thead { display: none; }
+      tbody tr {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        margin-bottom: 8px;
+        padding: 10px 12px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+          "name name fast"
+          "cat cat cat"
+          "t o s"
+          "note note note";
+        gap: 6px 8px;
+        align-items: center;
+      }
+      tbody tr:hover td { background: transparent; }
+      td {
+        padding: 0;
+        border: none;
+        text-align: left !important;
+      }
+      td.col-name { grid-area: name; font-size: 0.96rem; }
+      td.col-fast { grid-area: fast; text-align: right !important; }
+      td.col-cat { grid-area: cat; font-size: 0.78rem; color: var(--muted); }
+      td.col-t { grid-area: t; }
+      td.col-o { grid-area: o; }
+      td.col-s { grid-area: s; }
+      td.col-note { grid-area: note; font-size: 0.76rem; color: var(--muted); padding-top: 2px; border-top: 1px solid var(--border); }
+      td.col-note:empty { display: none; }
+      td.col-t::before, td.col-o::before, td.col-s::before {
+        display: block;
+        font-size: 0.68rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        margin-bottom: 2px;
+      }
+      td.col-t::before { content: "Telekom"; }
+      td.col-o::before { content: "One"; }
+      td.col-s::before { content: "SWEET.TV"; }
+      td.col-t, td.col-o, td.col-s {
+        background: #f8f9fc;
+        border-radius: 6px;
+        padding: 5px 6px;
+        text-align: center !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -201,13 +261,13 @@
       countEl.textContent = `Megjelenítve: ${filtered.length} / ${DATA.length} csatorna`;
       tbody.innerHTML = filtered.map(r => `
         <tr>
-          <td><strong>${esc(r.name)}</strong></td>
-          <td>${esc(r.cat)}</td>
-          <td class="center">${r.fast ? '<span class="pill fast">FAST</span>' : ''}</td>
-          <td class="center">${badge(r.t)}</td>
-          <td class="center">${badge(r.o)}</td>
-          <td class="center">${badge(r.s)}</td>
-          <td class="note">${esc(r.note)}</td>
+          <td class="col-name"><strong>${esc(r.name)}</strong></td>
+          <td class="col-cat">${esc(r.cat)}</td>
+          <td class="col-fast center">${r.fast ? '<span class="pill fast">FAST</span>' : ''}</td>
+          <td class="col-t center">${badge(r.t)}</td>
+          <td class="col-o center">${badge(r.o)}</td>
+          <td class="col-s center">${badge(r.s)}</td>
+          <td class="col-note note">${esc(r.note)}</td>
         </tr>
       `).join("");
     }
