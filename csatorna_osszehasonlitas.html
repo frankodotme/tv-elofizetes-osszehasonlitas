@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magyar TV-csatornalista összehasonlítás (2026)</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1b2230;
+      --muted: #606c80;
+      --border: #e1e5ef;
+      --accent: #2563eb;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --no: #b91c1c;
+      --no-bg: #fee2e2;
+      --fast: #92400e;
+      --fast-bg: #fef3c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    header { margin-bottom: 16px; }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; }
+    .sub { color: var(--muted); font-size: 0.9rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .card .lbl { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .card .val { font-size: 1.35rem; font-weight: 700; margin-top: 4px; }
+    .card .det { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    #search {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .btns { display: flex; flex-wrap: wrap; gap: 6px; }
+    button.flt {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    button.flt.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #f0f3f9; font-weight: 600; position: sticky; top: 0; }
+    tr:hover td { background: #fafbff; }
+    td.center, th.center { text-align: center; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+    .yes { color: var(--ok); background: var(--ok-bg); }
+    .no { color: var(--no); background: var(--no-bg); }
+    .fast { color: var(--fast); background: var(--fast-bg); }
+    .count { font-size: 0.82rem; color: var(--muted); }
+    .note { color: var(--muted); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Magyar TV-csatornalista összehasonlítás (2026)</h1>
+      <div class="sub">
+        Legnagyobb alapcsomagok kiegészítők nélkül: <strong>Telekom TV M/L</strong> (2026.11 ÁSZF) ·
+        <strong>One TV Family 2026</strong> (helyi 501–522 nélkül) ·
+        <strong>SWEET.TV L</strong> (VOD nélkül) · Generálva: 2026-12-22
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <div class="lbl">Telekom TV M/L</div>
+        <div class="val">108</div>
+        <div class="det">108 lineáris · 77 HD</div>
+      </div>
+      <div class="card">
+        <div class="lbl">One TV Family 2026</div>
+        <div class="val">109</div>
+        <div class="det">109 lineáris · 65 HD</div>
+      </div>
+      <div class="card">
+        <div class="lbl">SWEET.TV L</div>
+        <div class="val">168</div>
+        <div class="det">102 lineáris · 66 FAST · 149 HD/4K</div>
+      </div>
+      <div class="card">
+        <div class="lbl">Közös mag (mind 3)</div>
+        <div class="val">80</div>
+        <div class="det">Összes egyedi: 207 (141 lineáris)</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Keresés csatornanévre, kategóriára vagy megjegyzésre...">
+      <div class="btns" id="filters">
+        <button class="flt active" data-f="all">Mind</button>
+        <button class="flt" data-f="diff">Csak eltérések</button>
+        <button class="flt" data-f="nofast">FAST elrejtése</button>
+        <button class="flt" data-f="cat:Sport">Sport</button>
+        <button class="flt" data-f="cat:Film">Film</button>
+        <button class="flt" data-f="cat:Ismeretterjesztő">Ismeretterjesztő</button>
+        <button class="flt" data-f="cat:Gyerek">Gyerek</button>
+        <button class="flt" data-f="cat:Zene">Zene</button>
+        <button class="flt" data-f="cat:Külföldi">Külföldi</button>
+      </div>
+      <div class="count" id="count"></div>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Csatornanév</th>
+            <th>Kategória</th>
+            <th class="center">FAST?</th>
+            <th class="center">Telekom</th>
+            <th class="center">One</th>
+            <th class="center">SWEET.TV</th>
+            <th>Megjegyzés/HD</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const DATA = [{"name": "Brazzers", "cat": "Felnőtt", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "PureBabes TV", "cat": "Felnőtt", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Reality Kings", "cat": "Felnőtt", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "AMC", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "AXN", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "AXN Crime", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "CANAL+ Action", "cat": "Film", "fast": false, "t": false, "o": true, "s": false, "note": "O:HD"}, {"name": "Cool TV", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Film Café", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Film Mánia", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Film+", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Film4", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "FilmBox+ Comedy", "cat": "Film", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "FilmBox+ Emotion", "cat": "Film", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "FilmBox+ Love&Crime", "cat": "Film", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "FilmBox+ One", "cat": "Film", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "FilmKlub", "cat": "Film", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "Galaxy4", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Izaura TV", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "Jocky TV", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Magyar Mozi TV", "cat": "Film", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:SD"}, {"name": "Max4", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:SD"}, {"name": "Mozi+", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Moziklub", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Moziverzum", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "PRIME", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:SD"}, {"name": "RTL Gold", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "RTL Három", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Sorozat+", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Sorozatklub", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Story4", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "TV2 Comedy", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "TV4", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Viasat Epic Drama", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "VIASAT2", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "VIASAT3", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "VIASAT6", "cat": "Film", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "Food Network", "cat": "Gasztronómia", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:HD · S:HD"}, {"name": "TV Paprika", "cat": "Gasztronómia", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "TV2 Séf", "cat": "Gasztronómia", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Baby TV", "cat": "Gyerek", "fast": false, "t": false, "o": true, "s": true, "note": "O:SD · S:HD"}, {"name": "Cartoon Network", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "Cartoonito", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "Disney Channel", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Duck TV", "cat": "Gyerek", "fast": false, "t": false, "o": true, "s": true, "note": "O:SD · S:SD"}, {"name": "JimJam", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Kölyökklub", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:HD · S:HD"}, {"name": "Minimax", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Nick Jr.", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Nickelodeon", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Nicktoons", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:SD"}, {"name": "TV2 Kids", "cat": "Gyerek", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "ATV", "cat": "Hírek", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Euronews", "cat": "Hírek", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Hír TV", "cat": "Hírek", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Animal Planet", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "BBC Earth", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Da Vinci", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:SD"}, {"name": "Discovery Channel", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "HGTV", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "HISTORY", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "Investigation Discovery (ID)", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Nat Geo Wild", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "National Geographic", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Ozone TV", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "RTL Otthon", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:HD · S:HD"}, {"name": "Spektrum", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Spektrum Home", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "TLC", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:SD · S:HD"}, {"name": "Travel Channel", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Travelxp", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "Viasat Explore", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Viasat History", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Viasat Nature", "cat": "Ismeretterjesztő", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Duna", "cat": "Közszolgálati", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Duna World / M4 Sport+", "cat": "Közszolgálati", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "M1", "cat": "Közszolgálati", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "M2 / Petőfi TV", "cat": "Közszolgálati", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "M5", "cat": "Közszolgálati", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Apostol TV", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "D1 TV", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "EWTN", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Heti TV", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Neshama TV", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "Pax TV", "cat": "Közösségi/Vallási", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Al Jazeera English", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "BBC News", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": true, "note": "O:SD · S:HD"}, {"name": "CCTV 4", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "CNN International", "cat": "Külföldi", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:HD"}, {"name": "Current Time", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "English Club TV", "cat": "Külföldi", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "France 24", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "France 24 Arabic", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "France 24 English", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "ORF2", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "Rai Uno", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "SAT.1", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "TRT World", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "TV Romana", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD · HD listában szerepel (hd-csatornak-hu)"}, {"name": "TV5MONDE Europe", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "TVE", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "TVP World", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "ZDF", "cat": "Külföldi", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "Šláger Muzika (CZ/SK)", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Šláger Originál (CZ/SK)", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Šláger Premium (CZ/SK)", "cat": "Külföldi", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Arena4", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Eurosport 1", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Eurosport 2", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "M4 Sport", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Match4", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Sport1", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Sport2", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Spíler1 TV", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Spíler2 TV", "cat": "Sport", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Telekom Good Game", "cat": "Sport", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD · Időszakos e-sport élő közvetítés"}, {"name": "The Fishing & Hunting Channel", "cat": "Sport", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "Trace Sport Stars", "cat": "Sport", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Deluxe Music", "cat": "Zene", "fast": false, "t": false, "o": false, "s": true, "note": "S:SD"}, {"name": "Dikh TV", "cat": "Zene", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "Jazz TV", "cat": "Zene", "fast": false, "t": true, "o": false, "s": false, "note": "T:SD"}, {"name": "Mezzo", "cat": "Zene", "fast": false, "t": false, "o": true, "s": false, "note": "O:HD"}, {"name": "MTV European", "cat": "Zene", "fast": false, "t": true, "o": true, "s": false, "note": "T:SD · O:SD"}, {"name": "Muzsika TV", "cat": "Zene", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "Sláger TV", "cat": "Zene", "fast": false, "t": true, "o": true, "s": false, "note": "T:HD · O:HD"}, {"name": "Stingray Classica", "cat": "Zene", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "Trace Brasil", "cat": "Zene", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Trace Latina", "cat": "Zene", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Trace UK", "cat": "Zene", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Trace Urban", "cat": "Zene", "fast": false, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Zenebutik", "cat": "Zene", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD"}, {"name": "ATV Extra", "cat": "Általános", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "RTL", "cat": "Általános", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "RTL Kettő", "cat": "Általános", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "SuperTV2", "cat": "Általános", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "TV2", "cat": "Általános", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Fashion TV", "cat": "Életmód", "fast": false, "t": false, "o": true, "s": false, "note": "O:SD"}, {"name": "FEM3 (volt TV2 Klub)", "cat": "Életmód", "fast": false, "t": true, "o": true, "s": true, "note": "T:SD · O:SD · S:SD · ÁSZF-ben még TV2 Klub néven"}, {"name": "Fit HD", "cat": "Életmód", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "Kanapé TV", "cat": "Életmód", "fast": false, "t": true, "o": false, "s": false, "note": "T:HD"}, {"name": "Life TV", "cat": "Életmód", "fast": false, "t": true, "o": true, "s": true, "note": "T:HD · O:HD · S:HD"}, {"name": "Akció zóna", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Bűnös Miami", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Bűnügyi nyomozás", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Crime TV", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Családi szórakozás", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Horror Land", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Kaland Plusz", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "MEGA HIT", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Premium Action", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Premium Comedy", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Premium Drama", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Premium Thriller", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Pénzjátszma", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Romantikus Dráma", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Romantikus Vígjáték", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Sci-Fi & Fantasy", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Thriller idő", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Top Filmek", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Valódi dráma", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Varázslatos Karácsony", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Vígjáték univerzum", "cat": "Film", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Cooking with Byron Talbott", "cat": "Gasztronómia", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Men With The Pot", "cat": "Gasztronómia", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "A Lármás család", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "A Mancs őrjárat", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "BABY SHARK TV", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Blip TV", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Cocobi TV. Fun Play", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Cocobi TV. Song", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Da Vinci: Dokik bevetésen", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Da Vinci: Fedezd fel a világot", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Da Vinci: Szórakoztató tanulás", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Hupikék Törpikék", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Magical Smile TV", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Mattel Junior", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "SpongeBob SquarePants", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Talking Tom Shorts", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Tini Nindzsa Teknőcök", "cat": "Gyerek", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "A világ rejtett oldala", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "A világ személyiségei", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Az ismerős gonosz", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Az opera legendái", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Divattörténelem", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Elnökök és vezetők", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Elveszett műtárgyak nyomában", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Filmcsillagok", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Gyilkosságok térképe", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Hollywoodi történetek", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Monarchiák és dinasztiák", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Mozilegendák", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Mítoszok és szörnyek", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Politikatörténet", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Pure Nature", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Science & Innovation", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Természetközelben", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Történelmi személyek", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Utazás & Kaland", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Video killed the radio star", "cat": "Ismeretterjesztő", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "A sport igaz története", "cat": "Sport", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Cars&Stars", "cat": "Sport", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Sporthorgászat", "cat": "Sport", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Unbeaten Channel", "cat": "Sport", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "London Élőzene", "cat": "Zene", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Élő Popkoncertek", "cat": "Zene", "fast": true, "t": false, "o": false, "s": true, "note": "S:HD"}, {"name": "Aquarium 4K", "cat": "Életmód", "fast": true, "t": false, "o": false, "s": true, "note": "S:4K"}, {"name": "Fireplace 4K", "cat": "Életmód", "fast": true, "t": false, "o": false, "s": true, "note": "S:4K"}];
+    let activeFilter = "all";
+    const tbody = document.getElementById("tbody");
+    const countEl = document.getElementById("count");
+    const searchEl = document.getElementById("search");
+
+    function badge(val) {
+      return val ? '<span class="pill yes">✓</span>' : '<span class="pill no">—</span>';
+    }
+    function esc(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const filtered = DATA.filter(r => {
+        if (activeFilter === "diff" && (r.t && r.o && r.s)) return false;
+        if (activeFilter === "nofast" && r.fast) return false;
+        if (activeFilter.startsWith("cat:") && r.cat !== activeFilter.slice(4)) return false;
+        if (q) {
+          const hay = (r.name + " " + r.cat + " " + r.note).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      countEl.textContent = `Megjelenítve: ${filtered.length} / ${DATA.length} csatorna`;
+      tbody.innerHTML = filtered.map(r => `
+        <tr>
+          <td><strong>${esc(r.name)}</strong></td>
+          <td>${esc(r.cat)}</td>
+          <td class="center">${r.fast ? '<span class="pill fast">FAST</span>' : ''}</td>
+          <td class="center">${badge(r.t)}</td>
+          <td class="center">${badge(r.o)}</td>
+          <td class="center">${badge(r.s)}</td>
+          <td class="note">${esc(r.note)}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("filters").addEventListener("click", e => {
+      const btn = e.target.closest("button.flt");
+      if (!btn) return;
+      document.querySelectorAll("button.flt").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeFilter = btn.dataset.f;
+      render();
+    });
+    searchEl.addEventListener("input", render);
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2975 @@
+{
+  "generated_at": "2026-12-22",
+  "sources": {
+    "telekom": {
+      "package": "Telekom TV M / Telekom TV L (Telekom TV_M_202603 / L_202603)",
+      "source_file": "lakossagi-aszf-2d-m-fuggelek-csatornakiosztasok-20261101-uj.pdf (1.1.6. szekció, hatályos 2026.11.01. és 2026.11.10.)",
+      "url": "https://www.telekom.hu/rolunk/static/sw/file/lakossagi-aszf-2d-m-fuggelek-csatornakiosztasok-20261101-uj.pdf",
+      "raw_row_count": 175,
+      "channels": [
+        {
+          "page": 25,
+          "pos": "1",
+          "raw_name": "M1",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "M1 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "2",
+          "raw_name": "M2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "M2 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "3",
+          "raw_name": "Duna",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "Duna HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "4",
+          "raw_name": "M4 Sport",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "M4 Sport HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "5",
+          "raw_name": "Duna World / M4 Sport+",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "Duna World HD / M4 Sport+ HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "6",
+          "raw_name": "M5",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "M5 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "7",
+          "raw_name": "TV2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "TV2 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "8",
+          "raw_name": "RTL",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "RTL HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "9",
+          "raw_name": "VIASAT3",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "VIASAT3 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "10",
+          "raw_name": "ATV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "ATV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "11",
+          "raw_name": "Hír TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "Hír TV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "12",
+          "raw_name": "Sport1",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "Sport1 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "13",
+          "raw_name": "Film+",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "Film+ HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "14",
+          "raw_name": "Ozone Tv",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "OzoneTV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "15",
+          "raw_name": "Life TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "",
+          "raw_name": "LifeTV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "16",
+          "raw_name": "CNN International",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 25,
+          "pos": "17",
+          "raw_name": "PRIME",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "PRIME HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "18",
+          "raw_name": "RTL Kettő",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "RTL Kettő HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "19",
+          "raw_name": "SuperTV2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "SuperTV2 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "20",
+          "raw_name": "Story4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Story4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "21",
+          "raw_name": "Mozi+",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Mozi+ HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "22",
+          "raw_name": "Film Café",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Film Café HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "23",
+          "raw_name": "TV4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "TV4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "24",
+          "raw_name": "VIASAT6**",
+          "tv_go": true,
+          "iptv_only": true
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "VIASAT 6 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "25",
+          "raw_name": "RTL Három",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "RTL Három HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "26",
+          "raw_name": "Spektrum Home",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Spektrum Home HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "27",
+          "raw_name": "Muzsika Tv",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "28",
+          "raw_name": "Da Vinci",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Da Vinci HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "29",
+          "raw_name": "Euronews",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "30",
+          "raw_name": "Sláger TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Sláger TV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "31",
+          "raw_name": "Kanapé TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Kanapé TV HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "32",
+          "raw_name": "Filmajánló",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "33",
+          "raw_name": "Bónusz",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "34",
+          "raw_name": "Magyar Mozi TV",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Magyar Mozi TV HD",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "35",
+          "raw_name": "D1 TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "36",
+          "raw_name": "Jazz TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "37",
+          "raw_name": "Telekom Good Game HD***",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "38",
+          "raw_name": "MTV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "39",
+          "raw_name": "EWTN",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "40",
+          "raw_name": "Sport2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "Sport2 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "41",
+          "raw_name": "AXN",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "",
+          "raw_name": "AXN HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 26,
+          "pos": "42",
+          "raw_name": "AMC",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "AMC HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "43",
+          "raw_name": "COOL",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "COOL HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "44",
+          "raw_name": "Spektrum",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Spektrum HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "45",
+          "raw_name": "National Geographic Channel",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "National Geographic Channel HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "46",
+          "raw_name": "Travel Channel",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Travel Channel HD (2026.11.10-től Telekom",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "47",
+          "raw_name": "Discovery Channel",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Discovery Channel HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "48",
+          "raw_name": "TV Paprika",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "TV Paprika HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "49",
+          "raw_name": "Nicktoons",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Nicktoons HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "50",
+          "raw_name": "Minimax",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "51",
+          "raw_name": "JimJam",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "52",
+          "raw_name": "Nickeodeon",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "53",
+          "raw_name": "Disney Channel",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "54",
+          "raw_name": "Animal Planet",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Animal Planet HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "55",
+          "raw_name": "Eurosport1",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Eurosport1 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "56",
+          "raw_name": "BBC Earth",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "BBC Earth HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "57",
+          "raw_name": "National Geographic Wild",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "National Geographic Wild HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "58",
+          "raw_name": "HISTORY",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "HISTORY HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "59",
+          "raw_name": "Heti Tv",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "60",
+          "raw_name": "ID",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "ID HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "61",
+          "raw_name": "Izaura TV**",
+          "tv_go": true,
+          "iptv_only": true
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Izaura TV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "62",
+          "raw_name": "Film4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Film4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "63",
+          "raw_name": "Galaxy4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "",
+          "raw_name": "Galaxy4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "64",
+          "raw_name": "Apostol TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "65",
+          "raw_name": "Fit HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "66",
+          "raw_name": "TLC HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "67",
+          "raw_name": "TV2 Comedy",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 27,
+          "pos": "68",
+          "raw_name": "Spíler1 TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Spíler1 TV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "69",
+          "raw_name": "TV2 Séf",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "70",
+          "raw_name": "Spíler2 TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Spíler2 TV HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "71",
+          "raw_name": "ATV Extra",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "ATV Extra HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "72",
+          "raw_name": "Viasat History HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "73",
+          "raw_name": "Viasat Explore",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Viasat Explore HD (2026.11.10-től Telekom TV- n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "74",
+          "raw_name": "Viasat Nature",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Viasat Nature HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "75",
+          "raw_name": "NESHAMA TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "76",
+          "raw_name": "Pax TV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "77",
+          "raw_name": "Stingray Classica",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Stingray Classica HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "78",
+          "raw_name": "Eurosport2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Eurosport2 HD (2026.11.10-től Telekom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "79",
+          "raw_name": "Cartoonito HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "80",
+          "raw_name": "Cartoon Network**",
+          "tv_go": true,
+          "iptv_only": true
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Cartoon Network HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "81",
+          "raw_name": "Nick JR",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "82",
+          "raw_name": "Dikh TV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "83",
+          "raw_name": "English Club HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "84",
+          "raw_name": "TV2 Klub",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "85",
+          "raw_name": "Zenebutik",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "86",
+          "raw_name": "TV2 Kids",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "87",
+          "raw_name": "Film Mánia",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Film Mánia HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "88",
+          "raw_name": "Viasat Epic Drama",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Viasat Epic Drama HD (2026.11.10-től Tele- kom TV-n csak HD)",
+          "tv_go": false,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "89",
+          "raw_name": "Viasat 2",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "90",
+          "raw_name": "AXN Crime HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "91",
+          "raw_name": "Sorozat+",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "92",
+          "raw_name": "RTL GOLD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "93",
+          "raw_name": "Fishing and Hunting",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "",
+          "raw_name": "Fishing and Hunting HD (2026.11.10-től Tele-",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "94",
+          "raw_name": "Filmbox+one HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "95",
+          "raw_name": "Filmbox+love&crime",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "96",
+          "raw_name": "Filmbox+comedy HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 28,
+          "pos": "97",
+          "raw_name": "Filmbox+emotion HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "98",
+          "raw_name": "Jocky",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "99",
+          "raw_name": "Moziverzum",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "Moziverzum HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "100",
+          "raw_name": "Euronews HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "101",
+          "raw_name": "Arena4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "Arena4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "102",
+          "raw_name": "HGTV",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "HGTV HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "103",
+          "raw_name": "Match4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "Match4 HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "104",
+          "raw_name": "Max4",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "Max4 HD (2026.11.10-től Telekom TV-n csak",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "105",
+          "raw_name": "Moziklub",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "106",
+          "raw_name": "Sorozatklub",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "107",
+          "raw_name": "Kölyökklub",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "108",
+          "raw_name": "RTL OTTHON",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "109",
+          "raw_name": "FoodNetwork",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "110",
+          "raw_name": "Travelxp HD",
+          "tv_go": true,
+          "iptv_only": false
+        },
+        {
+          "page": 29,
+          "pos": "",
+          "raw_name": "FilmKlub",
+          "tv_go": true,
+          "iptv_only": false
+        }
+      ]
+    },
+    "one": {
+      "package": "TV Family 2026 (One TV / DVB-C, helyi 501–522 nélkül)",
+      "source_file": "DVBC_csatkio_202609-2.pdf (109 digitális csatorna, ebből 65 HD)",
+      "url": "https://multimedia.one.hu/pdf/one/applications/csatornakiosztas/DVBC_csatkio_202609-2.pdf",
+      "raw_row_count": 109,
+      "channels": [
+        {
+          "pos": "2",
+          "raw_name": "M1 HD",
+          "category": "Közszolgálati"
+        },
+        {
+          "pos": "4",
+          "raw_name": "M2 HD/Petőfi TV HD",
+          "category": "Közszolgálati"
+        },
+        {
+          "pos": "6",
+          "raw_name": "Duna HD",
+          "category": "Közszolgálati"
+        },
+        {
+          "pos": "8",
+          "raw_name": "M4 Sport HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "10",
+          "raw_name": "Duna World HD/M4 Sport+ HD",
+          "category": "Közszolgálati"
+        },
+        {
+          "pos": "12",
+          "raw_name": "M5 HD",
+          "category": "Közszolgálati"
+        },
+        {
+          "pos": "552",
+          "raw_name": "Pax Televízió",
+          "category": "Közösségi/Vallási"
+        },
+        {
+          "pos": "553",
+          "raw_name": "EWTN",
+          "category": "Közösségi/Vallási"
+        },
+        {
+          "pos": "556",
+          "raw_name": "Heti TV",
+          "category": "Közösségi/Vallási"
+        },
+        {
+          "pos": "23",
+          "raw_name": "TV4 HD",
+          "category": "Film"
+        },
+        {
+          "pos": "32",
+          "raw_name": "RTL HD",
+          "category": "Általános"
+        },
+        {
+          "pos": "34",
+          "raw_name": "TV2 HD",
+          "category": "Általános"
+        },
+        {
+          "pos": "36",
+          "raw_name": "VIASAT3 HD",
+          "category": "Film"
+        },
+        {
+          "pos": "37",
+          "raw_name": "VIASAT6",
+          "category": "Film"
+        },
+        {
+          "pos": "39",
+          "raw_name": "SuperTV2 HD",
+          "category": "Általános"
+        },
+        {
+          "pos": "41",
+          "raw_name": "Moziverzum HD",
+          "category": "Film"
+        },
+        {
+          "pos": "42",
+          "raw_name": "RTL KETTŐ HD",
+          "category": "Általános"
+        },
+        {
+          "pos": "43",
+          "raw_name": "Film+ HD",
+          "category": "Film"
+        },
+        {
+          "pos": "44",
+          "raw_name": "Mozi+ HD",
+          "category": "Film"
+        },
+        {
+          "pos": "45",
+          "raw_name": "Moziklub",
+          "category": "Film"
+        },
+        {
+          "pos": "46",
+          "raw_name": "Cool HD",
+          "category": "Film"
+        },
+        {
+          "pos": "48",
+          "raw_name": "Sorozat+",
+          "category": "Film"
+        },
+        {
+          "pos": "49",
+          "raw_name": "RTL Gold",
+          "category": "Film"
+        },
+        {
+          "pos": "50",
+          "raw_name": "AXN HD",
+          "category": "Film"
+        },
+        {
+          "pos": "52",
+          "raw_name": "AXN Crime",
+          "category": "Film"
+        },
+        {
+          "pos": "53",
+          "raw_name": "VIASAT2",
+          "category": "Film"
+        },
+        {
+          "pos": "54",
+          "raw_name": "Jocky TV",
+          "category": "Film"
+        },
+        {
+          "pos": "55",
+          "raw_name": "Izaura TV",
+          "category": "Film"
+        },
+        {
+          "pos": "61",
+          "raw_name": "PRIME HD",
+          "category": "Film"
+        },
+        {
+          "pos": "63",
+          "raw_name": "Story4 HD",
+          "category": "Film"
+        },
+        {
+          "pos": "65",
+          "raw_name": "Film Mánia HD",
+          "category": "Film"
+        },
+        {
+          "pos": "66",
+          "raw_name": "Film Cafe HD",
+          "category": "Film"
+        },
+        {
+          "pos": "68",
+          "raw_name": "RTL HÁROM HD",
+          "category": "Film"
+        },
+        {
+          "pos": "69",
+          "raw_name": "AMC HD",
+          "category": "Film"
+        },
+        {
+          "pos": "76",
+          "raw_name": "TV2 Comedy",
+          "category": "Film"
+        },
+        {
+          "pos": "77",
+          "raw_name": "FILMBOX+ One HD",
+          "category": "Film"
+        },
+        {
+          "pos": "78",
+          "raw_name": "Magyar Mozi TV",
+          "category": "Film"
+        },
+        {
+          "pos": "79",
+          "raw_name": "Sorozatklub",
+          "category": "Film"
+        },
+        {
+          "pos": "80",
+          "raw_name": "CANAL+ Action HD",
+          "category": "Film"
+        },
+        {
+          "pos": "82",
+          "raw_name": "Max4",
+          "category": "Film"
+        },
+        {
+          "pos": "84",
+          "raw_name": "Galaxy4 HD",
+          "category": "Film"
+        },
+        {
+          "pos": "85",
+          "raw_name": "Viasat Epic Drama HD",
+          "category": "Film"
+        },
+        {
+          "pos": "86",
+          "raw_name": "Film4 HD",
+          "category": "Film"
+        },
+        {
+          "pos": "88",
+          "raw_name": "ATV Extra HD",
+          "category": "Általános"
+        },
+        {
+          "pos": "225",
+          "raw_name": "Life TV HD",
+          "category": "Életmód"
+        },
+        {
+          "pos": "91",
+          "raw_name": "ATV HD",
+          "category": "Hírek"
+        },
+        {
+          "pos": "93",
+          "raw_name": "Hír TV HD",
+          "category": "Hírek"
+        },
+        {
+          "pos": "94",
+          "raw_name": "Euronews HD",
+          "category": "Hírek"
+        },
+        {
+          "pos": "151",
+          "raw_name": "Spíler1 TV HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "152",
+          "raw_name": "Sport1 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "153",
+          "raw_name": "Spíler2 TV HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "154",
+          "raw_name": "Sport2 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "156",
+          "raw_name": "Eurosport 1 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "158",
+          "raw_name": "Eurosport 2 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "162",
+          "raw_name": "Fishing & Hunting HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "165",
+          "raw_name": "Arena4 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "166",
+          "raw_name": "Match4 HD",
+          "category": "Sport"
+        },
+        {
+          "pos": "202",
+          "raw_name": "Spektrum HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "204",
+          "raw_name": "BBC Earth HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "205",
+          "raw_name": "National Geographic HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "206",
+          "raw_name": "Nat Geo Wild HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "207",
+          "raw_name": "Discovery Channel HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "210",
+          "raw_name": "Animal Planet HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "212",
+          "raw_name": "HGTV HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "213",
+          "raw_name": "RTL OTTHON HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "214",
+          "raw_name": "TLC",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "215",
+          "raw_name": "ID HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "216",
+          "raw_name": "History Channel HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "217",
+          "raw_name": "Ozone TV HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "218",
+          "raw_name": "Fashion TV",
+          "category": "Életmód"
+        },
+        {
+          "pos": "220",
+          "raw_name": "Viasat Explore HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "221",
+          "raw_name": "Viasat History HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "222",
+          "raw_name": "Viasat Nature HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "223",
+          "raw_name": "Travel Channel HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "251",
+          "raw_name": "TV Paprika HD",
+          "category": "Gasztronómia"
+        },
+        {
+          "pos": "252",
+          "raw_name": "Spektrum Home HD",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "254",
+          "raw_name": "TV2 Séf",
+          "category": "Gasztronómia"
+        },
+        {
+          "pos": "255",
+          "raw_name": "Food Network HD",
+          "category": "Gasztronómia"
+        },
+        {
+          "pos": "257",
+          "raw_name": "FEM3",
+          "category": "Életmód"
+        },
+        {
+          "pos": "259",
+          "raw_name": "Da Vinci",
+          "category": "Ismeretterjesztő"
+        },
+        {
+          "pos": "302",
+          "raw_name": "Disney Channel",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "303",
+          "raw_name": "Duck TV",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "304",
+          "raw_name": "Nickelodeon",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "306",
+          "raw_name": "Nick Jr",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "307",
+          "raw_name": "Minimax",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "308",
+          "raw_name": "Cartoonito",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "309",
+          "raw_name": "Cartoon Network",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "310",
+          "raw_name": "Jim Jam",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "311",
+          "raw_name": "Baby TV",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "312",
+          "raw_name": "TV2 Kids",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "313",
+          "raw_name": "Nicktoons",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "315",
+          "raw_name": "Kölyökklub HD",
+          "category": "Gyerek"
+        },
+        {
+          "pos": "351",
+          "raw_name": "Mezzo HD",
+          "category": "Zene"
+        },
+        {
+          "pos": "353",
+          "raw_name": "Muzsika TV",
+          "category": "Zene"
+        },
+        {
+          "pos": "354",
+          "raw_name": "Zenebutik",
+          "category": "Zene"
+        },
+        {
+          "pos": "356",
+          "raw_name": "MTV European",
+          "category": "Zene"
+        },
+        {
+          "pos": "360",
+          "raw_name": "Sláger TV HD",
+          "category": "Zene"
+        },
+        {
+          "pos": "361",
+          "raw_name": "Dikh TV HD",
+          "category": "Zene"
+        },
+        {
+          "pos": "401",
+          "raw_name": "CNN International (angol)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "402",
+          "raw_name": "BBC News (angol)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "404",
+          "raw_name": "English Club HD (angol)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "405",
+          "raw_name": "Al Jazeera English (angol)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "406",
+          "raw_name": "TV5MONDE Europe (francia)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "407",
+          "raw_name": "TVE (spanyol)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "408",
+          "raw_name": "ZDF (német)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "410",
+          "raw_name": "SAT.1 (német)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "413",
+          "raw_name": "ORF2 (német)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "414",
+          "raw_name": "Rai Uno (olasz)",
+          "category": "Külföldi"
+        },
+        {
+          "pos": "416",
+          "raw_name": "CCTV 4 (kínai)",
+          "category": "Külföldi"
+        }
+      ]
+    },
+    "sweet": {
+      "package": "SWEET.TV L (TV-csatornák, VOD nélkül)",
+      "source_file": "sweet.tv/hu-hu/tariffs -> Hasonlítsa össze + sweet.tv/hu-hu/tv/hd-csatornak-hu (168 csatorna)",
+      "url": "https://sweet.tv/hu-hu/tariffs",
+      "raw_row_count": 168,
+      "channels": [
+        {
+          "raw_name": "M1 HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "M2 HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "DUNA TV HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "M4 SPORT HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Cool TV HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "RTL HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "DUNA WORLD HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "M5 HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TV2 HD",
+          "category": "Nemzeti",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Varázslatos Karácsony HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Top Filmek HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "MEGA HIT HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Premium Comedy HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Horror Land HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Premium Action HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Premium Thriller HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Premium Drama HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Akció zóna HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Romantikus Vígjáték HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Crime TV HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Vígjáték univerzum HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Családi szórakozás HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Sci-Fi & Fantasy HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Kaland Plusz HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Thriller idő HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Romantikus Dráma HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Valódi dráma HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Sorozat+",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "RTL HÁROM HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TV4 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Film Cafe HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Story4 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Galaxy4 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Film4 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "AMC HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "RTL Gold",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Film+ HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat 3 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "AXN HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Film Mánia HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "AXN Crime HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "VIASAT 2",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat 6 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "SUPER TV2 HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "IZAURA TV HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "MOZI+ HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "PRIME",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TV2 Comedy",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "JOCKY TV",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "MOZIVERZUM HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Mozi Klub",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Sorozat Klub",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Max4",
+          "category": "Film",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Trace Sport Stars HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Unbeaten Channel HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "A sport igaz története HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Sporthorgászat HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Cars&Stars HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Match4 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Sport 1 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Arena4 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Eurosport 1 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Eurosport 2 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Sport 2 HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Spíler1 TV HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Spíler2 TV HD",
+          "category": "Sport",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Pure Nature HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Gyilkosságok térképe HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Politikatörténet HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Elnökök és vezetők HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Mítoszok és szörnyek HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Történelmi személyek HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Divattörténelem HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Filmcsillagok HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Elveszett műtárgyak nyomában HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Monarchiák és dinasztiák HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Mozilegendák HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Hollywoodi történetek HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Science & Innovation HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Video killed the radio star HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Az opera legendái HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "A világ személyiségei HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Nat Geo Wild HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Discovery HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Travel Channel HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Spektrum HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Spektrum Home HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat Explore HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat History HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Animal Planet HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Investigation Discovery HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TLC HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat Nature HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "National Geographic HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "FEM3",
+          "category": "Ismeretterjesztő",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "HGTV HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "BBC Earth HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Ozone TV HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Life TV HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "ATV Extra HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "RTL Otthon HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Hupikék Törpikék HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "A Mancs őrjárat HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "SpongeBob SquarePants HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "A Lármás család HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Tini Nindzsa Teknőcök HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Talking Tom Shorts HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Da Vinci: Dokik bevetésen HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Da Vinci: Fedezd fel a világot HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Da Vinci: Szórakoztató tanulás HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "BABY SHARK TV HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Mattel Junior HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Cocobi TV. Song HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Cocobi TV. Fun Play HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Blip TV HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Magical Smile TV HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Minimax",
+          "category": "Gyerek",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Cartoon Network HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Cartoonito HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Disney Channel",
+          "category": "Gyerek",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "JimJam",
+          "category": "Gyerek",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TV2 KIDS",
+          "category": "Gyerek",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Duck TV",
+          "category": "Gyerek",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Baby TV HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Kölyök Klub HD",
+          "category": "Gyerek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "A világ rejtett oldala HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Utazás & Kaland HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Természetközelben HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Men With The Pot HD",
+          "category": "Gasztronómia",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Cooking with Byron Talbott HD",
+          "category": "Gasztronómia",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "TV Paprika HD",
+          "category": "Gasztronómia",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Food Network HD",
+          "category": "Gasztronómia",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TV2 SÉF",
+          "category": "Gasztronómia",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "France 24 HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TVP World HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "CNN HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "BBC News HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Hír TV HD",
+          "category": "Hírek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "ATV HD",
+          "category": "Hírek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "France 24 English HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "France 24 Arabic HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Euronews HD",
+          "category": "Hírek",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "TRT World HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Current Time HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Trace Urban HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Trace UK HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Trace Brasil HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Trace Latina HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "London Élőzene HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Élő Popkoncertek HD",
+          "category": "Zene",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Muzsika TV",
+          "category": "Zene",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Deluxe Music",
+          "category": "Zene",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Šláger Muzika HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Šláger Originál HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Šláger Premium HD",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "ZENEBUTIK",
+          "category": "Zene",
+          "is_hd": false,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Fireplace 4K",
+          "category": "Életmód",
+          "is_hd": false,
+          "is_4k": true,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Aquarium 4K",
+          "category": "Életmód",
+          "is_hd": false,
+          "is_4k": true,
+          "is_fast": true
+        },
+        {
+          "raw_name": "TV Romana",
+          "category": "Külföldi",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Bűnügyi nyomozás HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Az ismerős gonosz HD",
+          "category": "Ismeretterjesztő",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Bűnös Miami HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Pénzjátszma HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": true
+        },
+        {
+          "raw_name": "Brazzers HD",
+          "category": "Felnőtt",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "PureBabes TV HD",
+          "category": "Felnőtt",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Reality Kings HD",
+          "category": "Felnőtt",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "RTL KETTŐ HD",
+          "category": "Általános",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        },
+        {
+          "raw_name": "Viasat Epic Drama HD",
+          "category": "Film",
+          "is_hd": true,
+          "is_4k": false,
+          "is_fast": false
+        }
+      ]
+    }
+  }
+}

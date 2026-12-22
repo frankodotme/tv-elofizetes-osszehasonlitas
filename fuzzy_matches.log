@@ -1,0 +1,12 @@
+# Bizonytalan csatorna-egyezések ellenőrző naplója (2026-12-22)
+# Szolgáltatók közti párok 72–99% hasonlósággal (SequenceMatcher), amelyek NEM lettek összevonva.
+# Találatok száma: 8
+
+[ 80.0%] 'Crime TV' (T:0,O:0,S:1)  <-->  'PRIME' (T:1,O:1,S:1)
+[ 81.5%] 'FilmBox+ Comedy' (T:1,O:0,S:0)  <-->  'FilmBox+ One' (T:1,O:1,S:0)
+[ 78.6%] 'FilmBox+ Emotion' (T:1,O:0,S:0)  <-->  'FilmBox+ One' (T:1,O:1,S:0)
+[ 72.0%] 'France 24' (T:0,O:0,S:1)  <-->  'France 24 Arabic' (T:0,O:0,S:1)
+[ 76.9%] 'HISTORY' (T:1,O:1,S:0)  <-->  'Story4' (T:1,O:1,S:1)
+[ 77.8%] 'TRT World' (T:0,O:0,S:1)  <-->  'TVP World' (T:0,O:0,S:1)
+[ 73.7%] 'Trace UK' (T:0,O:0,S:1)  <-->  'Trace Urban' (T:0,O:0,S:1)
+[ 85.7%] 'Travel Channel' (T:1,O:1,S:1)  <-->  'Travelxp' (T:1,O:0,S:0)

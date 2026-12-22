@@ -1,0 +1,4 @@
+# Letöltött nyers ÁSZF/programajánló PDF-ek (a forráslinkek a csatorna_diff.md-ben és raw_channels.json-ban szerepelnek)
+data/*.pdf
+__pycache__/
+*.pyc
