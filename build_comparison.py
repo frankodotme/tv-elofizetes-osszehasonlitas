@@ -1058,9 +1058,24 @@ def main() -> None:
     # ==========================================================================
     # 6. INTERAKTÍV HTML TÁBLÁZAT (csatorna_osszehasonlitas.html)
     # ==========================================================================
+    category_order = {
+        "Közszolgálati": 0,
+        "Általános": 1,
+        "Film": 2,
+        "Sport": 3,
+        "Ismeretterjesztő": 4,
+        "Gasztronómia": 5,
+        "Életmód": 6,
+        "Gyerek": 7,
+        "Hírek": 8,
+        "Zene": 9,
+        "Közösségi/Vallási": 10,
+        "Külföldi": 11,
+        "Felnőtt": 12,
+    }
     sorted_all = sorted(
         channels.values(),
-        key=lambda x: (x["is_fast"], x["category"], x["name"].lower()),
+        key=lambda x: (x["is_fast"], category_order.get(x["category"], 99), x["category"], x["name"].lower()),
     )
     js_rows = []
     for c in sorted_all:
